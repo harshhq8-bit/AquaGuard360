@@ -1,0 +1,11 @@
+/node_modules
+/.env
+/.env.*
+!/.env.example
+/supabase
+/bridge
+/firmware
+/tests
+/docs
+/dist
+/.git
